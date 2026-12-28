@@ -72,7 +72,7 @@ export function profilePage() {
 	// The welcome page's language switcher is only reachable while logged out, so
 	// the setting needs a home inside the app too. Profile is where the other
 	// account-level controls already live — storage, and now backup/restore.
-	// The plaintext export is offered here and nowhere else: it serialises the
+	// The plaintext export is offered here and nowhere else: it serializes the
 	// decrypted library, so it needs a library that is already unlocked.
 	const settingsBlock = /*HTML*/ `
         <div class="profile-settings">

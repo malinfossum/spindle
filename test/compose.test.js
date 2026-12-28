@@ -22,7 +22,7 @@ test("recordMarkup refuses a file that is not one <svg>", () => {
 });
 
 test("the maskable record sits inside the safe zone with plate around it", () => {
-	// Safe zone: a centred circle of radius 40 % of 512. The record's radius is
+	// Safe zone: a centered circle of radius 40 % of 512. The record's radius is
 	// 254; scaled, it must leave a visible band of plate under the tightest mask.
 	assert.ok(254 * MASKABLE_SCALE <= 204.8 - 16);
 });

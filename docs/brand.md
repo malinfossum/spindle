@@ -11,7 +11,7 @@ palette — can be promoted separately.
 
 ## The name
 
-A spindle is the post at the centre of a turntable, and the hole at the centre of
+A spindle is the post at the center of a turntable, and the hole at the center of
 a record. It names the thing the collection turns on without naming the
 collection. It is short, spellable, and not a music-streaming word.
 
@@ -34,11 +34,11 @@ device, so overclaiming is not a style problem, it is a trust problem.
 - **Norwegian is the source language.** English mirrors it key for key. Norwegian
   uses «», English uses "".
 
-## Colour
+## Color
 
 Two themes, dark first. Every value is a custom property on `:root`, with the
 light theme overriding the same names under `html[data-theme="light"]` — nothing
-in the stylesheet writes a raw colour.
+in the stylesheet writes a raw color.
 
 | Role | Dark | Light |
 |---|---|---|
@@ -53,23 +53,23 @@ in the stylesheet writes a raw colour.
 
 Rules that produced those numbers:
 
-- **The light greys are near-neutral, with at most a slight cool cast.** An
-  earlier version of this rule said the opposite — that near-neutral greys read
-  pink on a wide-gamut screen, so every light grey leaned blue: +8 on the page,
+- **The light grays are near-neutral, with at most a slight cool cast.** An
+  earlier version of this rule said the opposite — that near-neutral grays read
+  pink on a wide-gamut screen, so every light gray leaned blue: +8 on the page,
   +12 on the raised surface, +14 on the border, +19 on the muted text. What is
-  settled is that the pink is not a property of the greys: two materially
+  settled is that the pink is not a property of the grays: two materially
   different ramps — the old blue-leaning one and this near-neutral one, side by
   side — read the same salmon cast on the reference monitor (an AW3425DW), and
   a fault that survives the palette cannot be caused by it. A screenshot of the
   same screen is neutral on a phone, so the framebuffer is right and the display
-  pipeline is wrong. **The cause is Windows Auto Colour Management** (found
+  pipeline is wrong. **The cause is Windows Auto Color Management** (found
   2026-09-02): ACM was on for that monitor and re-mapped every pixel at the
   GPU output stage against a white point the panel does not have; switching
   it off made whites neutral at once. It is a display fault either way, and
   not a reason for anything in this table. Treat the reference display as
   suspect and the numbers below as measured, not eyeballed. What the current
-  direction rests on instead: the shared design system pins cool-cast greys
-  (R ≤ G ≤ B, no grey more than 8 points bluer than red) as of DS 3.4.0
+  direction rests on instead: the shared design system pins cool-cast grays
+  (R ≤ G ≤ B, no gray more than 8 points bluer than red) as of DS 3.4.0
   ([workbench PR #22](https://github.com/malinfossum/workbench/pull/22)),
   Spindle follows the shared rule so the two do not drift, and the retune
   raised contrast at every step rather than trading it away. The page keeps
@@ -80,7 +80,7 @@ Rules that produced those numbers:
 - **Muted text is darker than it looks like it needs to be.** `#5e6266` is 6.15:1
   on white and 5.43:1 on the page. The obvious `#777777` is 4.48:1 on white,
   which is under the floor — secondary text is still body text.
-- **The accent is the only saturated colour.** Everything else is grey. A
+- **The accent is the only saturated color.** Everything else is gray. A
   collection app is full of album art, and the interface should not compete with
   it.
 
@@ -99,7 +99,7 @@ network request, and Spindle makes none.
 - Radius: 6px for controls, 8px for small panels — the cover slot, the
   suggestion list, the mobile menu — and 10px for cards and the dialog. The
   storage bar is the one pill in the app; nothing else is fully round.
-- The content column is 880px, centred, with 1rem of page padding on mobile and
+- The content column is 880px, centered, with 1rem of page padding on mobile and
   1.5rem from the tablet breakpoint up.
 - Mobile-first, always: base styles target 375px, and layers go up at
   `min-width: 768px` and `min-width: 1024px`.
@@ -118,8 +118,8 @@ dependency.
   missing cover, and it is the spindle hole.
 
 Emoji are not icons. They render differently on every platform, carry their own
-colour into a themed interface, sit on the text baseline instead of the control's
-centre, and can be read aloud by name in the middle of a label.
+color into a themed interface, sit on the text baseline instead of the control's
+center, and can be read aloud by name in the middle of a label.
 
 ## Floors, not aspirations
 
@@ -130,7 +130,7 @@ These are checked, not hoped for:
 - Body text clears 4.5:1; borders and UI edges clear 3:1.
 - Focus is always visible, and never removed without something replacing it —
   when the real control is off screen, the ring goes on what the eye can see.
-- Nothing conveys meaning by colour alone.
+- Nothing conveys meaning by color alone.
 - `prefers-reduced-motion` is respected.
 
 ## Assets

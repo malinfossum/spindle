@@ -18,9 +18,7 @@ npm install
 npm run dev
 ```
 
-`npm run build` writes a production bundle to `dist/`, and `npm run preview` serves it. The preview registers the service worker, so after a rebuild the first reload still shows the previous build; close every preview tab and open it again to get the new one.
-
-Spindle needs a secure context for encryption. Opening `index.html` directly via `file://` will fail, because the Web Crypto API is unavailable there.
+Builds, tests and folder layout: [docs/development.md](docs/development.md)
 
 ## Features
 

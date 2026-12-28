@@ -1,12 +1,12 @@
 // The best-guess square (v0.7). Pixels in, { x, y, side } out. There is no
 // canvas and no DOM here, so the Node suite runs it on made-up pixel arrays.
 //
-// The guess is made by background colour. A phone photo of a sleeve has the
+// The guess is made by background color. A phone photo of a sleeve has the
 // table, the floor or the bed around it, so the ring along the photo's edge
 // shows what the background looks like, and anything that clearly differs
 // from it is the sleeve. Edge detection lost to this in the spec: cover art
 // is full of strong edges of its own. Anything that does not look like a
-// sleeve falls back to the centre: a busy background, a shape far from
+// sleeve falls back to the center: a busy background, a shape far from
 // square, or something small. The dialog that opens on the guess is where a
 // bad guess gets fixed.
 //
@@ -16,7 +16,7 @@ import { centreSquare, clampFrame, frameFromSquare, squareOf } from "./cropFrame
 
 // The ring: the outer 4 % of each side.
 export const RING_SHARE = 0.04;
-// When more than this share of the ring is far from the background colour,
+// When more than this share of the ring is far from the background color,
 // the background is not plain (a full shelf) and there is nothing to measure.
 export const BUSY_RING_SHARE = 0.3;
 // How far a pixel must be from the background, over R, G, B and alpha, to
@@ -32,7 +32,7 @@ export const LINE_SHARE = 0.5;
 // The box must be roughly square and cover at least a quarter of the photo.
 // With LINE_SHARE at 1/2 an upright sleeve always passes the area check, but a
 // sleeve shot at an angle passes only its middle rows and columns: its box can
-// be about 0.4 by 0.4 of the photo, and this check sends that to the centre.
+// be about 0.4 by 0.4 of the photo, and this check sends that to the center.
 export const MIN_RATIO = 0.8;
 export const MAX_RATIO = 1.25;
 export const MIN_AREA_SHARE = 0.25;
@@ -98,7 +98,7 @@ export function guessSquare(image, photo) {
 	if (ratio < MIN_RATIO || ratio > MAX_RATIO) return centreSquare(photo);
 	if (boxW * boxH < width * height * MIN_AREA_SHARE) return centreSquare(photo);
 
-	// The box's longer side, no bigger than the photo's shorter side, centred
+	// The box's longer side, no bigger than the photo's shorter side, centered
 	// on the box, then scaled back to the full photo.
 	const scale = photo.width / width;
 	const side = Math.min(Math.max(boxW, boxH) * scale, photo.width, photo.height);

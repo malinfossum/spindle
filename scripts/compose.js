@@ -32,7 +32,7 @@ function escapeXml(text) {
 
 // The welcome page's composition on dark: the name and the tagline on the left,
 // a large record running off the right edge. The record is 560 px across and
-// centred at (1080, 315), so its left edge is at x = 800 and the text keeps
+// centered at (1080, 315), so its left edge is at x = 800 and the text keeps
 // clear of it.
 export function ogSvg(record, { title, tagline }) {
 	const radius = 280;
@@ -81,7 +81,7 @@ export const BANNER_THEMES = {
 
 // Spine widths in px, left to right. "cd" spines are a case's height, not an
 // LP's, so the shelf reads as a mixed collection. The fourth spine takes the
-// accent: the one saturated colour, as in the app.
+// accent: the one saturated color, as in the app.
 const SPINES = [
 	[22, "lp"],
 	[30, "lp"],

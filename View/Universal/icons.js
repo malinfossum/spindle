@@ -2,19 +2,19 @@
 //
 // Spindle used emoji for its icons — ➕, ✖️, ✔️, 🎵 — which is a fine way to get
 // a prototype on screen and a poor way to ship: every platform draws them
-// differently, they carry their own colour into a themed UI, they sit on the
-// text baseline instead of on the button's centre, and a screen reader may read
+// differently, they carry their own color into a themed UI, they sit on the
+// text baseline instead of on the button's center, and a screen reader may read
 // the character's name out loud in the middle of a label.
 //
 // These are plain inline SVG instead. One stroke weight, one 24-unit grid,
-// stroke: currentColor so every icon inherits the colour of the control it sits
+// stroke: currentColor so every icon inherits the color of the control it sits
 // in and follows the theme with it. No dependency and no network request: the
 // markup is a template string, which also keeps `img-src` out of the policy.
 //
 // Every icon is decorative. The control around it carries the name — an
 // aria-label on a button, visible text beside it in a tag — so each one is
 // aria-hidden and focusable="false" (IE-era SVGs are focusable by default and
-// Edge still honours it, which would otherwise add a phantom tab stop).
+// Edge still honors it, which would otherwise add a phantom tab stop).
 
 const PATHS = {
 	// A record: outer edge, run-out groove, label.

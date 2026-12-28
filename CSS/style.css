@@ -41,13 +41,13 @@
 	--welcome-vinyl-opacity: 0.55;
 }
 
-/* Near-neutral greys with at most a slight cool cast: R <= G <= B, and no grey
+/* Near-neutral grays with at most a slight cool cast: R <= G <= B, and no gray
    more than 8 points bluer than it is red — the rule DS 3.4.0 pins for the
    shared light ramp. An earlier rule leaned every step blue (up to +19 on the
-   muted text) on the belief that near-neutral grey reads pink on a wide-gamut
+   muted text) on the belief that near-neutral gray reads pink on a wide-gamut
    screen. That belief is wrong for a reason that still holds: both ramps, shown
    side by side, read the same salmon cast on the reference monitor, so the cast
-   is display-side, not palette-side: Windows Auto Colour Management was on for
+   is display-side, not palette-side: Windows Auto Color Management was on for
    that monitor — do not retune these values against it. See docs/brand.md. */
 html[data-theme="light"] {
 	--bg: #eef1f6;
@@ -208,7 +208,7 @@ body {
 	min-width: 0;
 }
 
-/* Only the mobile bar pushes the field right; the desktop bar centres it in its
+/* Only the mobile bar pushes the field right; the desktop bar centers it in its
    own zone instead. */
 .nav-mobile .nav-search {
 	margin-left: auto;
@@ -308,7 +308,7 @@ body {
 /* ── Icons ──
    Inline SVG from View/Universal/icons.js. Each one is sized by its own width
    and height attributes; these rules only stop it behaving like text: a
-   baseline-aligned inline box that a line-height can shift off centre. */
+   baseline-aligned inline box that a line-height can shift off center. */
 .icon {
 	display: block;
 	flex-shrink: 0;
@@ -395,7 +395,7 @@ body {
 
 /* One row per choice, the whole row pressable, 44px tall at least, long names
    wrap. The second selector in each pair outranks .Navbar button (0,1,1), which
-   would otherwise centre, shrink and grey the rows of the navbar's picker. */
+   would otherwise center, shrink and gray the rows of the navbar's picker. */
 .picker-row,
 .Navbar .picker-row {
 	display: flex;
@@ -823,7 +823,7 @@ footer {
 	font-weight: 500;
 	white-space: nowrap;
 	/* The icon and its label are one line: inline-flex puts the SVG on the tag's
-	   centre line rather than on the text baseline. */
+	   center line rather than on the text baseline. */
 	display: inline-flex;
 	align-items: center;
 	gap: 0.3rem;
@@ -1520,7 +1520,7 @@ footer {
 		flex: 1;
 	}
 
-	/* Both outer zones grow equally, so the middle one stays centred however
+	/* Both outer zones grow equally, so the middle one stays centered however
 	   wide the links and account buttons happen to be. */
 	.nav-links,
 	.nav-actions {
@@ -1732,7 +1732,7 @@ footer {
 }
 
 /* The look-up and stay selects hold only Off and On, so they size to their
-   options and share the row's centre line with the label, the same way the
+   options and share the row's center line with the label, the same way the
    language picker above them does. At 320px the label wraps rather than the
    select, so the select keeps its place on the right. */
 .profile-settings-select {
@@ -1776,7 +1776,7 @@ footer {
    at the same height whatever their own box does. On a phone the row stacks —
    label, hint, control — the same shape as the log-out row below it; a hint
    squeezed beside "Eksporter ukryptert" at 375px ran to six lines. From tablet
-   up it is two columns: text on the left, the control on the right, centred on
+   up it is two columns: text on the left, the control on the right, centered on
    the whole text block rather than on the label alone, and the three controls
    share one right edge. */
 .backup-row {
@@ -1830,7 +1830,7 @@ footer {
 
 /* The file pickers.
    The <input type="file"> itself is moved off screen rather than hidden: it
-   stays focusable, keeps its native keyboard behaviour, and is still what a
+   stays focusable, keeps its native keyboard behavior, and is still what a
    screen reader announces. Its <label> is the visible control — that is what a
    click lands on, and unlike the browser's built-in "Choose File" widget it can
    be made to match the buttons beside it.
@@ -1951,7 +1951,7 @@ footer {
 }
 
 /* The crop dialog (v0.7). Full screen on a phone, where the square wants
-   every pixel; a centred box from 768 px up. The flex layout is scoped to
+   every pixel; a centered box from 768 px up. The flex layout is scoped to
    [open] so it never overrides the browser's display: none for a closed
    dialog. */
 .dialog-crop {
@@ -1970,8 +1970,8 @@ footer {
 	gap: 0.75rem;
 }
 
-/* Centred by auto margins, not justify-content: center. When the dialog is
-   taller than the screen (200 % text on a phone turned sideways), centring
+/* Centered by auto margins, not justify-content: center. When the dialog is
+   taller than the screen (200 % text on a phone turned sideways), centering
    pushes the title above the top, where no scrolling reaches it; auto margins
    fall back to the top instead. */
 .dialog-crop[open] > :first-child {
@@ -2052,7 +2052,7 @@ footer {
 }
 
 /* Styled from the theme's tokens rather than left native: a native track
-   draws light-mode colours on the dark theme, and its colours cannot be read
+   draws light-mode colors on the dark theme, and its colors cannot be read
    from computed styles to measure. The input is 44 px tall, so the whole row
    is the hit area. */
 .crop-tilt input[type="range"] {
@@ -2431,7 +2431,7 @@ body.chrome-hidden > footer {
 
 .notfound-body {
 	max-width: 34rem;
-	/* Not --text-muted: on the light theme that grey lands at roughly 4.3:1 over
+	/* Not --text-muted: on the light theme that gray lands at roughly 4.3:1 over
 	   --bg, just under AA, and this paragraph is the whole explanation. */
 	margin: 0 auto 1.5rem;
 	color: var(--text);
