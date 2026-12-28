@@ -65,7 +65,7 @@ export async function buildEncryptedBackup() {
 	};
 }
 
-// Serialises the decrypted library, so it needs an unlocked one. Opt-in only —
+// Serializes the decrypted library, so it needs an unlocked one. Opt-in only —
 // the controller puts an explicit warning in front of this.
 //
 // Covers are decrypted into it as data URLs. That is what "readable copy" means,

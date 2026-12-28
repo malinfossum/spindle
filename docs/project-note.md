@@ -13,7 +13,7 @@ album by scanning its barcode or typing it in, give it a genre and a shelf locat
 it again later by searching or filtering. It runs in the browser, installs as an app on a
 phone, and the library is encrypted on the device and never sent anywhere.
 
-The name comes from the post at the centre of a turntable: the thing a record turns on.
+The name comes from the post at the center of a turntable: the thing a record turns on.
 
 ## Background
 

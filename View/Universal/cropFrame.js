@@ -1,5 +1,5 @@
 // The crop frame's maths (v0.7, turned and straightened in v0.8). A frame is
-// { cx, cy, side, quarter, tilt }: the centre of the square that will be cut
+// { cx, cy, side, quarter, tilt }: the center of the square that will be cut
 // out, in the photo's own upright pixels, its side, the number of quarter
 // turns clockwise, and a tilt from -45 to 45 degrees. A photo is
 // { width, height }. Every function here is pure and returns a frame that is
@@ -8,7 +8,7 @@
 //
 // The pattern is the profile picture's: the square stays put and upright on
 // screen, and the photo moves and turns under it. A point s on the stage,
-// measured from the stage's centre in photo pixels, is the photo point
+// measured from the stage's center in photo pixels, is the photo point
 // p = c + R(-angle) · s. The stage, the pointer and the saved cover all use
 // that one mapping, so they cannot disagree.
 
@@ -136,7 +136,7 @@ export function clampFrame(frame, photo) {
 	};
 }
 
-// A point on the stage, measured from its centre in photo pixels, as a point
+// A point on the stage, measured from its center in photo pixels, as a point
 // in the photo.
 export function screenToPhoto(frame, sx, sy) {
 	const [dx, dy] = rotate(sx, sy, -angleOf(frame));
@@ -144,7 +144,7 @@ export function screenToPhoto(frame, sx, sy) {
 }
 
 // A new side and tilt, with the photo point (px, py) kept where it is on
-// screen: under the cursor, between two fingers, or at the square's centre.
+// screen: under the cursor, between two fingers, or at the square's center.
 export function transformAt(frame, photo, side, tilt, px, py) {
 	const nextTilt = tiltOf(tilt);
 	const { min, max } = sideLimits(photo, nextTilt);
@@ -163,7 +163,7 @@ export function zoomAt(frame, photo, side, px, py) {
 }
 
 // factor > 1 zooms in (a smaller square), factor < 1 zooms out. Without a
-// point it zooms around the square's centre, which is what the buttons and
+// point it zooms around the square's center, which is what the buttons and
 // the keys want.
 export function zoomBy(frame, photo, factor, px = frame.cx, py = frame.cy) {
 	return zoomAt(frame, photo, frame.side / factor, px, py);
@@ -179,7 +179,7 @@ export function setTilt(frame, photo, tilt, px = frame.cx, py = frame.cy, scale 
 }
 
 // A quarter turn clockwise. The frame lives in the photo's own pixels, which
-// a turn does not change, so the centre and the side stay; only the screen
+// a turn does not change, so the center and the side stay; only the screen
 // turns.
 export function turnQuarter(frame, photo) {
 	return clampFrame({ ...frame, quarter: frame.quarter + 1 }, photo);

@@ -2,7 +2,7 @@
 //
 // These five lived in the Controller until the module conversion made the
 // dependency visible: five View files were importing from Controller/Login and
-// Controller/Search just to ask the state a question. None of them is behaviour
+// Controller/Search just to ask the state a question. None of them is behavior
 // — they touch no DOM, start no timers, fire no events and change nothing. They
 // only read model.data, model.app and model.viewState and derive an answer,
 // which makes them Model, and a view may read them without pointing an import

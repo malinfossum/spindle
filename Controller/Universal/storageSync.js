@@ -35,7 +35,7 @@ function handlePrefsChangedElsewhere() {
 
 function handleLibraryChangedElsewhere() {
 	// Logged out there is nothing in memory to go stale. The welcome page does
-	// emphasise "Log in" or "Create library" depending on whether a library
+	// emphasize "Log in" or "Create library" depending on whether a library
 	// exists, so it still wants a re-render.
 	if (!isLoggedIn()) {
 		updateView();

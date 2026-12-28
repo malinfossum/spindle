@@ -239,7 +239,7 @@ function buildMusicForm(isEdit) {
             <!-- The file input is still a real, focusable <input type="file"> —
                  it is only moved off screen, with the <label> beside it as its
                  visible control. That keeps the native keyboard and screen-reader
-                 behaviour while dropping the browser's unstyleable "Choose File /
+                 behavior while dropping the browser's unstyleable "Choose File /
                  No file chosen" widget, which used to be nudged into place with a
                  210px margin and landed on top of the cover. -->
             <div class="form-cover">

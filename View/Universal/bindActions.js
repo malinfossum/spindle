@@ -2,7 +2,7 @@
 //
 // Interactive elements declare what they do with a data-action attribute
 // instead of an inline on* handler, and this looks the name up in the map the
-// controller hands over. Two reasons. The View stops carrying behaviour, which
+// controller hands over. Two reasons. The View stops carrying behavior, which
 // is the MVC rule the inline handlers broke. And with no inline handlers left,
 // the Content-Security-Policy no longer needs 'unsafe-inline' — which is the
 // setting that makes a CSP worth having at all.

@@ -361,7 +361,7 @@ const ACTIONS = {
 	"music-format": (_event, target) => {
 		// The <select> only offers valid values, so this guard is for a tampered
 		// DOM: an unknown value would be written to the record and later rendered
-		// through t() as a raw key. Anything unrecognised means "not set".
+		// through t() as a raw key. Anything unrecognized means "not set".
 		model.viewState.musicInfo.format = ALBUM_FORMATS.includes(target.value) ? target.value : "";
 	},
 	"music-notes": (_event, target) => {

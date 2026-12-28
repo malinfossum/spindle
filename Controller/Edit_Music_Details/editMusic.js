@@ -347,7 +347,7 @@ export async function saveImage(image) {
 	// so this is rare, and when it happens the field says so.
 	//
 	// Either way it goes to the form's preview, not to the album: nothing reaches
-	// IndexedDB until the album is saved, so choosing a cover and then cancelling
+	// IndexedDB until the album is saved, so choosing a cover and then canceling
 	// leaves no row behind. coverBusy disables the file input until the end, and
 	// the render in finally puts a fresh, empty input in its place.
 	form.coverBusy = true;

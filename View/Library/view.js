@@ -113,7 +113,7 @@ function controls(state) {
 	//
 	// Collapsed is a class and not the hidden attribute, which is what the chip
 	// panels use. hidden is a statement that the content is not rendered at all,
-	// and a screen reader honours it whatever the CSS says — so on a wide screen,
+	// and a screen reader honors it whatever the CSS says — so on a wide screen,
 	// where the media query paints the controls anyway, it would hide from
 	// assistive technology exactly the row everyone else can see.
 	return /*HTML*/ `

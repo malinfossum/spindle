@@ -38,7 +38,7 @@ const at = (x, y, side, quarter = 0, tilt = 0) => ({
 const near = (actual, expected, label = "") =>
 	assert.ok(Math.abs(actual - expected) < 1e-6, `${label} ${actual} is not ${expected}`);
 
-// Where a photo point lands on the stage, measured from its centre in photo
+// Where a photo point lands on the stage, measured from its center in photo
 // pixels: the inverse of screenToPhoto.
 function toScreen(frame, px, py) {
 	return rotate(px - frame.cx, py - frame.cy, frame.quarter * 90 + frame.tilt);
@@ -55,7 +55,7 @@ function corners(frame) {
 	].map(([sx, sy]) => screenToPhoto(frame, sx, sy));
 }
 
-// --- v0.7 behaviour, unchanged at tilt 0 ---
+// --- v0.7 behavior, unchanged at tilt 0 ---
 
 test("sideLimits: a quarter of the shorter side, never below 200 px", () => {
 	assert.deepEqual(sideLimits(PHOTO), { min: 750, max: 3000 });
@@ -88,7 +88,7 @@ test("clampFrame keeps the square inside the photo and inside the zoom limits", 
 		y: 2000,
 		side: 1000,
 	});
-	// Too big: v0.8 keeps the centre as near as it can, where v0.7 kept the
+	// Too big: v0.8 keeps the center as near as it can, where v0.7 kept the
 	// top-left corner. Only a frame the guess never produces is this big.
 	assert.deepEqual(squareOf(clampFrame(at(0, 0, 9000), PHOTO)), { x: 1000, y: 0, side: 3000 });
 	assert.deepEqual(squareOf(clampFrame(at(100, 100, 10), PHOTO)).side, 750);

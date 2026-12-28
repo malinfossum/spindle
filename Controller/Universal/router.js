@@ -5,7 +5,7 @@
 // importing four Controller modules, all of them for this one function. Deciding
 // where the app goes is not rendering — it validates the target, guards it
 // against auth state, seeds the add form and clears what the last page left
-// behind. That is behaviour, so it lives in the Controller.
+// behind. That is behavior, so it lives in the Controller.
 //
 // v0.2 item 3 put a URL in front of it. The decision half is unchanged and now
 // lives in resolveRoute(); navigate() is the same entry point the app has always

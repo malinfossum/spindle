@@ -1,10 +1,10 @@
-// Spindle — export / import behaviour (v0.1 task J).
+// Spindle — export / import behavior (v0.1 task J).
 //
 // Without this, a cleared browser profile means a lost library: there is no
 // account, no cloud copy and no password reset by design. Everything here is the
 // Controller half — the file format itself lives in Model/backup.js.
 //
-// Browsers cannot write a file silently. A download is: serialise → Blob →
+// Browsers cannot write a file silently. A download is: serialize → Blob →
 // object URL → click a temporary <a download> → revoke the URL.
 
 // A real backup is a few hundred kB. Anything past this is not one, and reading
@@ -113,7 +113,7 @@ export async function importBackupFile(input) {
 	if (!file) return;
 
 	// Clear the picker straight away so re-choosing the same file after a
-	// cancelled or failed import still fires a change event.
+	// canceled or failed import still fires a change event.
 	input.value = "";
 
 	if (file.size > IMPORT_MAX_BYTES) {
